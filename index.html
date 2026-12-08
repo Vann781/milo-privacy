@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milo — Privacy Policy</title>
+<meta name="description" content="Privacy policy for Milo by ITADAKI 17. Messages are end-to-end encrypted, the server is a temporary courier that keeps nothing, and opened memories live encrypted on your own device.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --desk:#E9DDC6; --cream:#F7F0E1; --ink:#2C2119; --inkSoft:#6E5A46;
+    --wax:#B0302A; --rule:#D9C8A9; --yellow:#FECA34;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);background:var(--desk);
+    font-family:'Alegreya Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+  .wrap{max-width:740px;margin:0 auto;padding:40px 22px 80px}
+  header{display:flex;align-items:center;gap:16px;margin:12px 0 6px}
+  header img{width:72px;height:72px;border-radius:18px}
+  h1{font-family:'Young Serif',serif;font-weight:400;font-size:2.5rem;margin:0;line-height:1}
+  .kicker{font-family:'Alegreya Sans',sans-serif;font-weight:700;letter-spacing:2px;
+    text-transform:uppercase;color:var(--wax);font-size:.72rem;margin:0 0 4px}
+  .tagline{color:var(--inkSoft);margin:6px 0 0}
+  .updated{color:var(--inkSoft);font-size:.86rem;margin-top:16px}
+  .card{background:var(--cream);border:1px solid var(--rule);border-radius:16px;padding:20px 24px;margin:22px 0}
+  .tl{color:var(--wax);font-weight:700}
+  h2{font-family:'Young Serif',serif;font-weight:400;font-size:1.4rem;margin:34px 0 10px;
+    padding-top:14px;border-top:1px solid var(--rule)}
+  h2:first-of-type{border-top:none}
+  a{color:var(--wax)}
+  ul{padding-left:20px} li{margin:7px 0}
+  .warn{background:#fff6e5;border:1px solid var(--yellow);border-radius:14px;padding:16px 20px;margin:22px 0}
+  footer{margin-top:50px;color:var(--inkSoft);font-size:.85rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Privacy Policy</p>
+  <header>
+    <img src="icon.png" alt="Milo icon">
+    <div>
+      <h1>Milo</h1>
+      <p class="tagline">Leave things for your friends that open when you meet.</p>
+    </div>
+  </header>
+  <p class="updated">Last updated: 8 December 2026</p>
+
+  <div class="card">
+    <span class="tl">In short:</span> What you send is end-to-end encrypted and can only be
+    opened when you and your friend are physically together. The server is a temporary
+    courier — it can never read your messages, and it deletes them once they are delivered
+    or after they expire. Opened memories live, encrypted, on your own phone. There are no
+    ads and no analytics.
+  </div>
+
+  <h2>Who provides Milo</h2>
+  <p>Milo is developed and published by <b>ITADAKI 17</b> (developer: Vayu Mishra).</p>
+
+  <h2>What stays on the server (and for how long)</h2>
+  <ul>
+    <li><b>A pending, encrypted drop.</b> A letter, photo or voice note you send is encrypted
+      on your device before it leaves. Its decryption key is split in two: one half is held
+      for the recipient, the other never leaves your phone until you meet. <b>The server
+      cannot read the content.</b></li>
+    <li><b>It is temporary.</b> Every drop carries an expiry — you choose up to a maximum of
+      <b>90 days</b>. If it is never delivered, it is deleted automatically.</li>
+    <li><b>It is deleted on delivery.</b> Once your friend opens a drop and it is saved on
+      their device, the server copy — the envelope, the ciphertext and the key half — is
+      deleted. The server is not an archive of your memories.</li>
+  </ul>
+
+  <h2>What lives on your device</h2>
+  <p>Opened letters, photos, voice notes and your shared timeline are stored <b>only on your
+    phone</b>, encrypted at rest with a key held in the Android Keystore. This is why they
+    work offline — and why they are yours.</p>
+
+  <h2>The little we keep to run the app</h2>
+  <ul>
+    <li>Your anonymous user id and public identity key.</li>
+    <li>Your friend code and basic profile (your display name).</li>
+    <li>Who your friends are.</li>
+    <li>(Later) a notification token, so a friend can nudge you.</li>
+  </ul>
+  <p>We do <b>not</b> store message contents, your private media, a history of where you have
+    been, or the transcripts of your meetings.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><b>Nearby devices / Bluetooth &amp; Wi-Fi:</b> to find your friend's phone in the same
+      room and run the in-person handshake. No location history is kept.</li>
+    <li><b>Location:</b> only to check a "open at this place" lock, evaluated on the sender's
+      device. Your location is not stored or shared.</li>
+    <li><b>Camera, photos &amp; microphone:</b> only when you choose to attach a photo or record
+      a voice note. Nothing is captured in the background.</li>
+  </ul>
+
+  <h2>Sharing with third parties</h2>
+  <p>None. Milo has no advertising and no analytics SDKs, and does not sell or share your
+    data. Encrypted delivery uses Google Firebase (Firestore, Storage, anonymous Auth) purely
+    as infrastructure; Firebase never receives readable content or your private keys.</p>
+
+  <div class="warn">
+    <b>Back up your memories.</b> Because opened memories live only on your phone, <b>uninstalling
+    Milo without an encrypted backup will permanently delete them.</b> Milo offers a
+    passphrase-protected backup you can save yourself.
+  </div>
+
+  <h2>Children</h2>
+  <p>Milo is not directed at children under 13 and does not knowingly collect their data.</p>
+
+  <h2>Changes</h2>
+  <p>Updates will be posted here with a new date.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:vayumishra0199@gmail.com">vayumishra0199@gmail.com</a> ·
+     <a href="https://itadaki17-web.onrender.com">itadaki17-web.onrender.com</a></p>
+
+  <footer>© 2026 ITADAKI 17 · Milo · Developed by Vayu Mishra</footer>
+</div>
+</body>
+</html>
